@@ -1,0 +1,6 @@
+# Compiled MetaTrader files
+*.ex5
+*.ex4
+# Logs and tester output
+*.log
+*.csv
